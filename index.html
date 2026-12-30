@@ -84,7 +84,157 @@ console.<span class="tok-method">log</span>(<span class="tok-string">"runs AFTER
 <div class="modal-backdrop" id="modalBackdrop">
  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <h3 id="modalTitle">Edit note</h3><p id="modalDesc">Changes apply only to this note. Pasted multi-topic content can be split into separate notes.</p>
-  <div class="field"><label for="newTitle">Title</label><div class="title-row"><div class="section-icon-field" id="sectionIconField" style="display: none;"><button type="button" id="iconBtn" title="Choose icon" aria-label="Choose icon" aria-expanded="false">＋</button><select id="newSectionIcon" hidden=""><option value="＋">＋ General</option><option value="⌘">⌘ Concepts</option><option value="⇄">⇄ Processes</option><option value="▤">▤ Topics</option><option value="≋">≋ Examples</option><option value="↔">↔ Comparison</option><option value="⚙">⚙ Setup</option><option value="◈">◈ Fundamentals</option><option value="◇">◇ Practice</option><option value="♢">♢ Security</option><option value="▦">▦ Reference</option><option value="▣">▣ Tools</option><option value="⇧">⇧ Projects</option><option value="▧">▧ Data</option><option value="📘">📘 Learning</option><option value="⭐">⭐ Favorite</option><option value="🗂️">🗂️ Collection</option></select></div><input id="newTitle" placeholder="Note title"></div><div class="icon-grid" id="iconGrid" hidden=""><button type="button" data-icon="＋" title="General" aria-label="General" aria-pressed="true">＋</button><button type="button" data-icon="⌘" title="Concepts" aria-label="Concepts" aria-pressed="false">⌘</button><button type="button" data-icon="⇄" title="Processes" aria-label="Processes" aria-pressed="false">⇄</button><button type="button" data-icon="▤" title="Topics" aria-label="Topics" aria-pressed="false">▤</button><button type="button" data-icon="≋" title="Examples" aria-label="Examples" aria-pressed="false">≋</button><button type="button" data-icon="↔" title="Comparison" aria-label="Comparison" aria-pressed="false">↔</button><button type="button" data-icon="⚙" title="Setup" aria-label="Setup" aria-pressed="false">⚙</button><button type="button" data-icon="◈" title="Fundamentals" aria-label="Fundamentals" aria-pressed="false">◈</button><button type="button" data-icon="◇" title="Practice" aria-label="Practice" aria-pressed="false">◇</button><button type="button" data-icon="♢" title="Security" aria-label="Security" aria-pressed="false">♢</button><button type="button" data-icon="▦" title="Reference" aria-label="Reference" aria-pressed="false">▦</button><button type="button" data-icon="▣" title="Tools" aria-label="Tools" aria-pressed="false">▣</button><button type="button" data-icon="⇧" title="Projects" aria-label="Projects" aria-pressed="false">⇧</button><button type="button" data-icon="▧" title="Data" aria-label="Data" aria-pressed="false">▧</button><button type="button" data-icon="📘" title="Learning" aria-label="Learning" aria-pressed="false">📘</button><button type="button" data-icon="⭐" title="Favorite" aria-label="Favorite" aria-pressed="false">⭐</button><button type="button" data-icon="🗂️" title="Collection" aria-label="Collection" aria-pressed="false">🗂️</button></div></div>
+  <div class="field"><label for="newTitle">Title</label><div class="title-row"><div class="section-icon-field" id="sectionIconField" style="display: none;"><button type="button" id="iconBtn" title="Choose icon" aria-label="Choose icon" aria-expanded="false">＋</button><select id="newSectionIcon" hidden>
+  <optgroup label="Original">
+    <option value="＋">＋ General</option>
+    <option value="⌘">⌘ Concepts</option>
+    <option value="⇄">⇄ Processes</option>
+    <option value="▤">▤ Topics</option>
+    <option value="≋">≋ Examples</option>
+    <option value="↔">↔ Comparison</option>
+    <option value="⚙">⚙ Setup</option>
+    <option value="◈">◈ Fundamentals</option>
+    <option value="◇">◇ Practice</option>
+    <option value="♢">♢ Security</option>
+    <option value="▦">▦ Reference</option>
+    <option value="▣">▣ Tools</option>
+    <option value="⇧">⇧ Projects</option>
+    <option value="▧">▧ Data</option>
+    <option value="📘">📘 Learning</option>
+    <option value="⭐">⭐ Favorite</option>
+    <option value="🗂️">🗂️ Collection</option>
+  </optgroup>
+
+  <optgroup label="Mono: Study">
+    <option value="✎">✎ Notes</option>
+    <option value="✓">✓ Completed</option>
+    <option value="☐">☐ To Do</option>
+    <option value="❓&#xFE0E;">❓&#xFE0E; Questions</option>
+    <option value="❗&#xFE0E;">❗&#xFE0E; Important</option>
+    <option value="★">★ Key Points</option>
+    <option value="§">§ Chapters</option>
+    <option value="¶">¶ Summary</option>
+    <option value="※">※ Remarks</option>
+    <option value="∴">∴ Conclusions</option>
+    <option value="↻">↻ Revision</option>
+    <option value="⌕">⌕ Research</option>
+  </optgroup>
+
+  <optgroup label="Mono: Tech">
+    <option value="⌨&#xFE0E;">⌨&#xFE0E; Coding</option>
+    <option value="λ">λ Functions</option>
+    <option value="{ }">{ } Code Blocks</option>
+    <option value="‹/›">‹/› Web</option>
+    <option value="⎇">⎇ Version Control</option>
+    <option value="⛁">⛁ Database</option>
+    <option value="☁&#xFE0E;">☁&#xFE0E; Cloud</option>
+    <option value="⌬">⌬ Architecture</option>
+    <option value="⚡&#xFE0E;">⚡&#xFE0E; Performance</option>
+    <option value="⚠&#xFE0E;">⚠&#xFE0E; Troubleshooting</option>
+  </optgroup>
+
+  <optgroup label="Mono: Math and Science">
+    <option value="∑">∑ Mathematics</option>
+    <option value="π">π Formulas</option>
+    <option value="√">√ Algebra</option>
+    <option value="△">△ Geometry</option>
+    <option value="∫">∫ Calculus</option>
+    <option value="∞">∞ Advanced</option>
+    <option value="⚛&#xFE0E;">⚛&#xFE0E; Physics</option>
+    <option value="⌛&#xFE0E;">⌛&#xFE0E; History</option>
+  </optgroup>
+
+  <optgroup label="Color: Study">
+    <option value="📝">📝 Notes</option>
+    <option value="📚">📚 Library</option>
+    <option value="📖">📖 Reading</option>
+    <option value="🎓">🎓 Course</option>
+    <option value="🧠">🧠 Memory</option>
+    <option value="💡">💡 Ideas</option>
+    <option value="❓">❓ Questions</option>
+    <option value="✅">✅ Completed</option>
+    <option value="📌">📌 Pinned</option>
+    <option value="🔖">🔖 Bookmark</option>
+    <option value="🎯">🎯 Goals</option>
+    <option value="🗓️">🗓️ Schedule</option>
+    <option value="⏰">⏰ Deadlines</option>
+    <option value="🏆">🏆 Achievements</option>
+  </optgroup>
+
+  <optgroup label="Color: Tech">
+    <option value="💻">💻 Programming</option>
+    <option value="🌐">🌐 Networking</option>
+    <option value="☁️">☁️ Cloud</option>
+    <option value="🗄️">🗄️ Database</option>
+    <option value="🖥️">🖥️ Systems</option>
+    <option value="📱">📱 Mobile</option>
+    <option value="🤖">🤖 AI</option>
+    <option value="🔒">🔒 Security</option>
+    <option value="🛠️">🛠️ Tools</option>
+    <option value="🧩">🧩 Modules</option>
+    <option value="🐞">🐞 Debugging</option>
+    <option value="🚀">🚀 Deployment</option>
+  </optgroup>
+
+  <optgroup label="Color: Subjects">
+    <option value="🧮">🧮 Mathematics</option>
+    <option value="🔬">🔬 Science</option>
+    <option value="🧪">🧪 Chemistry</option>
+    <option value="🧬">🧬 Biology</option>
+    <option value="🔭">🔭 Astronomy</option>
+    <option value="🌍">🌍 Geography</option>
+    <option value="🏛️">🏛️ History</option>
+    <option value="🗣️">🗣️ Languages</option>
+    <option value="🎨">🎨 Design</option>
+    <option value="🎵">🎵 Music</option>
+    <option value="💼">💼 Business</option>
+    <option value="📊">📊 Analytics</option>
+  </optgroup>
+
+  <optgroup label="Color: Documentum">
+    <option value="🔌">🔌 API</option>
+    <option value="📄">📄 Content</option>
+    <option value="🛢️">🛢️ Database</option>
+    <option value="🏢">🏢 Repository</option>
+    <option value="🖧">🖧 Content Server</option>
+    <option value="📡">📡 Docbroker</option>
+    <option value="🔎">🔎 DQL Query</option>
+    <option value="⌨️">⌨️ IAPI / IDQL</option>
+    <option value="📦">📦 DFC</option>
+    <option value="🔗">🔗 REST Services</option>
+    <option value="🏷️">🏷️ Object Types</option>
+    <option value="📋">📋 Metadata</option>
+    <option value="🔁">🔁 Workflow</option>
+    <option value="♻️">♻️ Lifecycle</option>
+    <option value="🛡️">🛡️ Permissions (ACL)</option>
+    <option value="👥">👥 Users and Groups</option>
+    <option value="🗃️">🗃️ Storage</option>
+    <option value="🖼️">🖼️ Renditions</option>
+    <option value="🔍">🔍 xPlore Search</option>
+    <option value="⏱️">⏱️ Jobs and Methods</option>
+    <option value="🪟">🪟 D2 / Webtop Client</option>
+    <option value="📜">📜 Logs</option>
+    <option value="🚚">🚚 Migration</option>
+    <option value="⬆️">⬆️ Upgrade</option>
+  </optgroup>
+
+  <optgroup label="Mono: Documentum">
+    <option value="⎆">⎆ API</option>
+    <option value="🗎&#xFE0E;">🗎&#xFE0E; Content</option>
+    <option value="⛃">⛃ Database</option>
+    <option value="⌂">⌂ Repository</option>
+    <option value="≣">≣ Content Server</option>
+    <option value="⊚">⊚ Docbroker</option>
+    <option value="⊳">⊳ DQL Query</option>
+    <option value="❯_">❯_ IAPI / IDQL</option>
+    <option value="⬡">⬡ Object Types</option>
+    <option value="☰">☰ Metadata</option>
+    <option value="⇶">⇶ Workflow</option>
+    <option value="⟳">⟳ Lifecycle</option>
+    <option value="⊘">⊘ Permissions (ACL)</option>
+    <option value="⚇">⚇ Users and Groups</option>
+  </optgroup>
+</select></div><input id="newTitle" placeholder="Note title"></div><div class="icon-grid" id="iconGrid" hidden=""><button type="button" data-icon="＋" title="General" aria-label="General" aria-pressed="true">＋</button><button type="button" data-icon="⌘" title="Concepts" aria-label="Concepts" aria-pressed="false">⌘</button><button type="button" data-icon="⇄" title="Processes" aria-label="Processes" aria-pressed="false">⇄</button><button type="button" data-icon="▤" title="Topics" aria-label="Topics" aria-pressed="false">▤</button><button type="button" data-icon="≋" title="Examples" aria-label="Examples" aria-pressed="false">≋</button><button type="button" data-icon="↔" title="Comparison" aria-label="Comparison" aria-pressed="false">↔</button><button type="button" data-icon="⚙" title="Setup" aria-label="Setup" aria-pressed="false">⚙</button><button type="button" data-icon="◈" title="Fundamentals" aria-label="Fundamentals" aria-pressed="false">◈</button><button type="button" data-icon="◇" title="Practice" aria-label="Practice" aria-pressed="false">◇</button><button type="button" data-icon="♢" title="Security" aria-label="Security" aria-pressed="false">♢</button><button type="button" data-icon="▦" title="Reference" aria-label="Reference" aria-pressed="false">▦</button><button type="button" data-icon="▣" title="Tools" aria-label="Tools" aria-pressed="false">▣</button><button type="button" data-icon="⇧" title="Projects" aria-label="Projects" aria-pressed="false">⇧</button><button type="button" data-icon="▧" title="Data" aria-label="Data" aria-pressed="false">▧</button><button type="button" data-icon="📘" title="Learning" aria-label="Learning" aria-pressed="false">📘</button><button type="button" data-icon="⭐" title="Favorite" aria-label="Favorite" aria-pressed="false">⭐</button><button type="button" data-icon="🗂️" title="Collection" aria-label="Collection" aria-pressed="false">🗂️</button></div></div>
   <div class="field red-title-field" id="redTitleField" style=""><label class="red-title-choice" for="newRedTitle"><input type="checkbox" id="newRedTitle"> Show this title as a red subtitle</label><div class="editor-hint">You can save a title without adding any content.</div></div>
   <div class="field"><label for="newContent">Content</label><div class="editor-toolbar" id="editorToolbar" style="">
    <span class="history-tools"><button type="button" id="undoEdit" title="Undo (Ctrl/Cmd+Z)" aria-label="Undo">↶</button><button type="button" id="redoEdit" title="Redo (Ctrl/Cmd+Shift+Z)" aria-label="Redo" disabled="">↷</button></span>
@@ -289,7 +439,7 @@ function openEditor(mode,sectionId,data={}){
  $('#modalBackdrop').classList.add('open');$('#newTitle').value=data.title||'';$('#newContent').value=data.content||'';$('#newRedTitle').checked=!!data.redTitle;$('#newSectionIcon').value=data.icon||'＋';syncIcon();showIconGrid(false);editorHistory={undo:[],redo:[],lastValue:$('#newContent').value,lastSnapshotAt:0};updateHistoryButtons();
  const map={addNote:['Add note(s)','Add a title-only note, or paste an answer to split its intro and Markdown headings into separate notes.'],addSection:['Create a new section','Create a personal section matching the same card and formatting behavior as the source sections.'],editNote:['Edit note','Changes apply only to this note. Pasted multi-topic content can be split into separate notes.'],editSource:['Edit source topic copy','This saves a personal editable copy. The original Word-derived content remains embedded and can be restored by reverting the edit.'],renameSection:['Rename section','Change the display title of this personal section.']};
  $('#modalTitle').textContent=map[mode][0];$('#modalDesc').textContent=map[mode][1];$('#saveModal').textContent=mode==='addNote'?'Add note(s)':mode==='addSection'?'Create section':mode==='renameSection'?'Rename section':'Save changes';$('#saveModal').dataset.mode=mode;$('#saveModal').dataset.section=sectionId||'';$('#saveModal').dataset.id=data.id||'';
- const hideContent=mode==='renameSection';$('#newContent').style.display=hideContent?'none':'';$('#editorToolbar').style.display=hideContent?'none':'';$('#redTitleField').style.display=(mode==='renameSection'||mode==='addSection'||mode==='editSource')?'none':'';$('#sectionIconField').style.display=(mode==='renameSection'||mode==='addSection')?'grid':'none';$('#newTitle').placeholder=mode==='renameSection'?'New section name':mode==='addSection'?'Section name':'Note title';
+ const hideContent=(mode==='renameSection'||mode==='addSection');$('#newContent').style.display=hideContent?'none':'';$('#editorToolbar').style.display=hideContent?'none':'';$('#redTitleField').style.display=(mode==='renameSection'||mode==='addSection'||mode==='editSource')?'none':'';$('#sectionIconField').style.display=(mode==='renameSection'||mode==='addSection')?'grid':'none';$('#newTitle').placeholder=mode==='renameSection'?'New section name':mode==='addSection'?'Section name':'Note title';
  $('#editorHint').textContent='Paste a ChatGPT or Gemini answer to split its opening topic and Markdown headings into separate notes. Bold text, tables, lists, code blocks and URLs are preserved. Leave Content empty to save a title-only note.';
  setTimeout(()=>$('#newTitle').focus({preventScroll:true}),40);
 }
